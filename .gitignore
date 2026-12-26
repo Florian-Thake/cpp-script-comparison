@@ -1,0 +1,14 @@
+# Python bytecode caches
+__pycache__/
+
+# written by the scripts when you run them
+/scripts/status-*.md
+/scripts/snapshots/
+/cache/
+
+# IDEs and systems
+.vs/
+.vscode/
+.idea/
+*.user
+.DS_Store

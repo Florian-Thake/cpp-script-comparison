@@ -1,0 +1,20 @@
+ID,Language,Status,Last release,License,Since,Last commit,Activity,Community,Kind
+angelscript,AngelScript,maintained,2026-11-09 · 2.39.0,Zlib,2003,2026-12-23,commits in 4 of the last 4 completed quarters,318 stars on GitHub,Engine
+chaiscript,ChaiScript,dormant — burst Apr–May 2026,2018-05-29 · v6.1.0 — none since,BSD-3-Clause,2009,2026-05-02,commits in 1 of the last 4 completed quarters,"3,144 stars on GitHub",Engine
+cpython,CPython,maintained,2026-12-08 · 3.15.3,Python-2.0,1991,2026-12-26,commits in 4 of the last 4 completed quarters,"76,893 stars on GitHub",Engine
+daslang,daslang,maintained,2026-10-31 · 0.6.5,BSD-3-Clause,2018,2026-12-25,commits in 4 of the last 4 completed quarters,"1,231 stars on GitHub",Engine
+duktape,Duktape,sporadic — first commits in 31 months,2022-02-19 · 2.7.0,MIT,2013,2026-09-05,commits in 1 of the last 4 completed quarters,"6,220 stars on GitHub",Engine
+gravity,Gravity,maintained — revived 2026,2026-10-11 · 0.9.9,MIT,2017,2026-11-16,commits in 3 of the last 4 completed quarters,"4,602 stars on GitHub",Engine
+jerryscript,JerryScript,dormant,2024-12-18 · v3.0.0,Apache-2.0,2016,2025-10-08,commits in 1 of the last 4 completed quarters,"7,419 stars on GitHub",Engine
+jinx,Jinx,sporadic — toolchain-only update 2026-08,2026-08-09 · v1.3.11 (bare tag),MIT,2019,2026-09-02,commits in 1 of the last 4 completed quarters,331 stars on GitHub,Engine
+libriscv,libriscv — sandbox VM,maintained,2026-12-25 · v1.23,BSD-3-Clause,2019,2026-12-23,commits in 4 of the last 4 completed quarters,"1,145 stars on GitHub",Sandbox VM
+lua,Lua (PUC-Rio),maintained,2026-08-03 · 5.5.1,MIT,1994,2026-12-16,commits in 4 of the last 4 completed quarters,"10,540 stars on GitHub",Engine
+luajit,LuaJIT,maintained,rolling — no releases by policy,MIT,2005,2026-11-28,commits in 4 of the last 4 completed quarters,"5,885 stars on GitHub",Engine
+luau,Luau,maintained,2026-12-18 · 0.751 (weekly),MIT,2021,2026-12-18,commits in 4 of the last 4 completed quarters,"6,282 stars on GitHub",Engine
+pocketpy,PocketPy,maintained,2026-12-12 · v2.2.1,MIT,2022,2026-12-21,commits in 4 of the last 4 completed quarters,"2,144 stars on GitHub",Engine
+quickjs,QuickJS / quickjs-ng,maintained,2026-06-04 (date-versioned),MIT,2019,2026-12-25,commits in 4 of the last 4 completed quarters,"11,213 stars on GitHub",Engine
+quirrel,Quirrel — Squirrel fork,maintained,"2026-12-17 · 4.57.4, in source — no GitHub release since v4.6.0 (2023)",MIT,2019,2026-12-17,commits in 4 of the last 4 completed quarters,232 stars on GitHub,Engine
+squirrel,Squirrel,dormant,2022-02-10 · 3.2,MIT,2003,2026-02-28,commits in 1 of the last 4 completed quarters,"1,075 stars on GitHub",Engine
+teascript,TeaScript — the author's project,maintained,2026-12-12 · 0.17.2,MPL-2.0,2023,2026-12-12,commits in 4 of the last 4 completed quarters,74 stars on GitHub,Engine
+wasmtime,Wasmtime — sandbox VM,maintained,2026-12-22 · v52.0.1,Apache-2.0 WITH LLVM-exception,2019,2026-12-24,commits in 4 of the last 4 completed quarters,"19,046 stars on GitHub",Sandbox VM
+wren,Wren,dormant,2021-04-08 · 0.4.0,MIT,2016,2025-11-19,commits in 1 of the last 4 completed quarters,"8,207 stars on GitHub",Engine
